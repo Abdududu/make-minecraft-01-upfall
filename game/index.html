@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPFALL — the two-sided sky island</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070b1c'/%3E%3Cpath d='M16 5l8 11-8 11-8-11z' fill='%2348e7c2'/%3E%3Cpath d='M16 9l4 7-4 7-4-7z' fill='%23eaffff'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #070b1c; }
+  #game {
+    position: fixed; inset: 0; width: 100%; height: 100%;
+    object-fit: contain; display: block; touch-action: none;
+    cursor: crosshair; background: #070b1c;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="UPFALL: a floating two-sided sky island of blocks. Mine sky-gems from its underside, flip your gravity and bounce on clouds."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
